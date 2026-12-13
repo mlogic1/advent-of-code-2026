@@ -16,7 +16,8 @@
 
 std::unordered_map<int, std::pair<std::string, std::string>(*)(const std::filesystem::path&)> all_days =
 {
-	{ 1, Day01::RunDay }
+	{ 1, Day01::RunDay },
+	{ 2, Day02::RunDay }
 };
 
 int main(int argc, const char* argv[])
